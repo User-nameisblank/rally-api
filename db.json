@@ -1,0 +1,21 @@
+{
+  "rally_autos": [
+    { "id": 1, "naam": "Peugeot 206 WRC", "jaar": 1999, "pk": 300, "tijdperk_id": 1 },
+    { "id": 2, "naam": "Citroën Xsara F2 Kit Car", "jaar": 1998, "pk": 280, "tijdperk_id": 2 },
+    { "id": 3, "naam": "Volkswagen Polo WRC", "jaar": 2013, "pk": 315, "tijdperk_id": 3 },
+    { "id": 4, "naam": "Mitsubishi Lancer WRC", "jaar": 2001, "pk": 300, "tijdperk_id": 1 },
+    { "id": 5, "naam": "Ford Puma WRC (Rally1)", "jaar": 2022, "pk": 500, "tijdperk_id": 5 },
+    { "id": 6, "naam": "Skoda Fabia WRC", "jaar": 2003, "pk": 300, "tijdperk_id": 1 },
+    { "id": 7, "naam": "Hyundai i20 WRC", "jaar": 2014, "pk": 300, "tijdperk_id": 3 },
+    { "id": 8, "naam": "Citroën C3 WRC", "jaar": 2017, "pk": 380, "tijdperk_id": 4 },
+    { "id": 9, "naam": "Toyota Yaris WRC", "jaar": 2017, "pk": 380, "tijdperk_id": 4 },
+    { "id": 10, "naam": "Subaru Impreza WRC", "jaar": 1997, "pk": 300, "tijdperk_id": 1 }
+  ],
+  "tijdperken": [
+    { "id": 1, "naam": "WRC 2.0 Turbo", "omschrijving": "De iconische 2-liter turbo periode (1997-2010)." },
+    { "id": 2, "naam": "F2 Kit Car", "omschrijving": "Hoogtoerige voorwielaandrijvers die de WRC's soms versloegen op asfalt." },
+    { "id": 3, "naam": "WRC 1.6 Turbo", "omschrijving": "De overstap naar compactere motoren (2011-2016)." },
+    { "id": 4, "naam": "WRC Plus", "omschrijving": "Extreme aerodynamica en veel meer vermogen (2017-2021)." },
+    { "id": 5, "naam": "Rally1 Hybrid", "omschrijving": "De moderne tijd met hybride ondersteuning (2022-heden)." }
+  ]
+}
