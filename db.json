@@ -1,16 +1,116 @@
 {
   "rally_autos": [
-    { "id": 1, "naam": "Peugeot 206 WRC", "jaar": 1999, "pk": 300, "tijdperk_id": 1 },
-    { "id": 2, "naam": "Citroën Xsara F2 Kit Car", "jaar": 1998, "pk": 280, "tijdperk_id": 2 },
-    { "id": 3, "naam": "Volkswagen Polo WRC", "jaar": 2013, "pk": 315, "tijdperk_id": 3 },
-    { "id": 4, "naam": "Mitsubishi Lancer WRC", "jaar": 2001, "pk": 300, "tijdperk_id": 1 },
-    { "id": 5, "naam": "Ford Puma WRC (Rally1)", "jaar": 2022, "pk": 500, "tijdperk_id": 5 },
-    { "id": 6, "naam": "Skoda Fabia WRC", "jaar": 2003, "pk": 300, "tijdperk_id": 1 },
-    { "id": 7, "naam": "Hyundai i20 WRC", "jaar": 2014, "pk": 300, "tijdperk_id": 3 },
-    { "id": 8, "naam": "Citroën C3 WRC", "jaar": 2017, "pk": 380, "tijdperk_id": 4 },
-    { "id": 9, "naam": "Toyota Yaris WRC", "jaar": 2017, "pk": 380, "tijdperk_id": 4 },
-    { "id": 10, "naam": "Subaru Impreza WRC", "jaar": 1997, "pk": 300, "tijdperk_id": 1 }
+    {
+      "id": 1,
+      "naam": "Peugeot 206 WRC",
+      "jaar": 1999,
+      "pk": 300,
+      "tijdperk_id": 1,
+      "img_static": "https://www.supercars.net/blog/wp-content/uploads/2016/04/2001_Peugeot_206WRC1.jpg",
+      "img_action1": "https://peugeot-sport.com/wp-content/uploads/2022/01/2000-suede-gronholm-min-1920x1278.jpg",
+      "img_action2": "https://www.autohebdo.fr/app/uploads/2022/08/DPPI_00000818_168-scaled-e1660308586728.jpg"
+    },
+
+    {
+      "id": 2,
+      "naam": "Citroën Xsara F2 Kit Car",
+      "jaar": 1998,
+      "pk": 280,
+      "tijdperk_id": 2,
+      "img_static": "https://www.rallybodykits.com/images/citroen/citroen-xsara-kit-car-maxi-fase-1-loeb.jpg",
+      "img_action1": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Jes%C3%BAs_Puras_-_1998_Rallye_Cantabria.jpg",
+      "img_action2": "https://dirtfish-editorial.s3-accelerate.amazonaws.com/2022/08/980419E_Bugalski_mkl_rkcm458.jpg"
+    },
+
+    { 
+      "id": 3, 
+      "naam": "Volkswagen Polo WRC", 
+      "jaar": 2013, 
+      "pk": 315, 
+      "tijdperk_id": 3,
+      "img_static": "https://modelsshop.eu/pub/media/catalog/product/1/8/18rmc070b.20_04.jpg",
+      "img_action1": "https://upload.wikimedia.org/wikipedia/commons/0/0d/S%C3%A9bastien_Ogier_%26_Julien_Ingrassia_Volkswagen_Polo_R_WRC_2013.jpg",
+      "img_action2": "https://live.staticflickr.com/5499/10538361503_4528e62800_b.jpg"
+    },
+
+    { 
+      "id": 4, 
+      "naam": "Mitsubishi Lancer WRC", 
+      "jaar": 2001, 
+      "pk": 300, 
+      "tijdperk_id": 1,
+      "img_static": "https://racemarket.net/oc-content/uploads/39/29721.jpg",
+      "img_action1": "https://www.mitsubishi-motors.com/en/brand/motorsports/wrc/2001/images/2001_01_312.png",
+      "img_action2": "https://live.staticflickr.com/1868/44705386342_be95cedb50_b.jpg"
+    },
+
+    { 
+      "id": 5, 
+      "naam": "Ford Puma WRC (Rally1)", 
+      "jaar": 2022, 
+      "pk": 500, 
+      "tijdperk_id": 5,
+      "img_static": "https://car-images.bauersecure.com/wp-images/4566/pumawrc51.jpg",
+      "img_action1": "https://www.wrcwings.tech/wp-content/uploads/2024/06/DSC_4890-scaled.jpeg",
+      "img_action2": "https://www.raceclutchcenter.com/cdn/shop/files/PumaRally1_Estonia_pro.jpg?v=1730994236"
+    },
+
+    { 
+      "id": 6, 
+      "naam": "Skoda Fabia WRC", 
+      "jaar": 2003, 
+      "pk": 300, 
+      "tijdperk_id": 1,
+      "img_static": "https://www.ultimatecarpage.com/images/car/1665/Skoda-Fabia-WRC-11947.jpg",
+      "img_action1": "https://cdn.skoda-storyboard.com/2017/07/Jani-Paasonen-Jani-Vainikka-%C5%A0KODA-FABIA-WRC-%C5%A0KODA-Motorsport.-Rally-Mexico-2005-1440x810.jpg",
+      "img_action2": "https://www.slowlysideways.de/wp-content/uploads/2022/05/Kratochvil-Skoda-Fabia-WRC-alt-gardemeister-Tdc2003-fred-01.jpg"
+    },
+
+    { 
+      "id": 7, 
+      "naam": "Hyundai i20 WRC", 
+      "jaar": 2014, 
+      "pk": 300, 
+      "tijdperk_id": 3,
+      "img_static": "https://car-images.bauersecure.com/wp-images/10240/0001hyundai2014wrcresized.jpg",
+      "img_action1": "https://www.snaplap.net/wp-content/uploads/2016/08/Hyundai-i20Wrc-2014-neuville-sardinia.jpg",
+      "img_action2": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Oliver_at_the_2021_Arctic_Rally.jpg"
+    },
+
+    { 
+      "id": 8, 
+      "naam": "Citroën C3 WRC", 
+      "jaar": 2017, 
+      "pk": 380, 
+      "tijdperk_id": 4,
+      "img_static": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Citro%C3%ABn_C3_WRC_-_2016_%2864%29.jpg/1280px-Citro%C3%ABn_C3_WRC_-_2016_%2864%29.jpg",
+      "img_action1": "https://sport-auto.ch/wp-content/uploads/2017/10/20170122216AL.jpg",
+      "img_action2": "https://www.wrcwings.tech/wp-content/uploads/2019/11/MC17-03.jpg"
+    },
+
+    { 
+      "id": 9, 
+      "naam": "Toyota Yaris WRC", 
+      "jaar": 2017, 
+      "pk": 380, 
+      "tijdperk_id": 4,
+      "img_static": "https://cdn-1.motorsport.com/static/img/archive/autosport/news/127482_1003857/s8/1003857.jpg",
+      "img_action1": "https://global.toyota/pages/news/images/2017/07/31/WRC/p002.jpg",
+      "img_action2": "https://toyotagazooracing.com/pages/contents/en/assets/images/release/2017/other/0202-01/other_0202-02.jpg"
+    },
+
+    { 
+      "id": 10, 
+      "naam": "Subaru Impreza WRC", 
+      "jaar": 1997, 
+      "pk": 300, 
+      "tijdperk_id": 1,
+      "img_static": "https://live.staticflickr.com/7400/11894140775_a786167a0d_b.jpg",
+      "img_action1": "https://www.snaplap.net/wp-content/uploads/2017/01/SubaruImprezaWRC-1997-mcrae-sanremo.jpg",
+      "img_action2": "https://images.hgmsites.net/hug/1997-subaru-wrc-impreza-002_100195403_h.jpg"
+    }
   ],
+  
   "tijdperken": [
     { "id": 1, "naam": "WRC 2.0 Turbo", "omschrijving": "De iconische 2-liter turbo periode (1997-2010)." },
     { "id": 2, "naam": "F2 Kit Car", "omschrijving": "Hoogtoerige voorwielaandrijvers die de WRC's soms versloegen op asfalt." },
